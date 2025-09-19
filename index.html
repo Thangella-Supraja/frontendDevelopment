@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neoteric Enrollment</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div>
+      <h1>🚀 Neoteric New Batch</h1>
+      <p>Join our Java Full Stack program and become industry-ready!</p>
+      <button onclick="document.getElementById('enroll').scrollIntoView({behavior:'smooth'});">
+        Enroll Now
+      </button>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <h2>Why Choose Neoteric?</h2>
+    <div class="feature-cards">
+      <div class="card">👩‍💻 Hands-on Coding</div>
+      <div class="card">📚 Expert Trainers</div>
+      <div class="card">🌐 Real Projects</div>
+      <div class="card">💼 Job Assistance</div>
+    </div>
+  </section>
+
+  <!-- Enrollment Form -->
+  <section class="enroll" id="enroll">
+    <h2>Enroll for Java Full Stack</h2>
+    <form id="enrollForm" action="https://formspree.io/f/mqadrewv" method="POST">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="phone" placeholder="Phone" required>
+
+      <!-- Hidden input so Formspree gets the course info -->
+      <input type="hidden" name="course" value="Java Full Stack">
+      <p><b>Course:</b> Java Full Stack</p>
+
+      <button type="submit">📩 Submit</button>
+    </form>
+    <p id="successMsg"></p>
+  </section>
+</body>
+</html>
